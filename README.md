@@ -1,12 +1,12 @@
 # 👋 Hi, I'm Mathieu Gillet
 
-I'm a web developer specializing in React, redux, Express js, Nestjs and Symfony.  I'm a passionate developer. What makes me most proud is having been able to work on complex projects.  I'd like to continue discovering this exceptional profession through other project opportunities.
+I'm a web developer specializing in React, redux, Express js, Nestjs and Symfony.  I'm a passionate developer. What makes me most proud is having been able to work on complex projects as like architecture microservices.  I'd like to continue discovering this exceptional profession through other project opportunities.
 
 ## 💻 Curently Project
-Just finished an app project to enable parents to organize their children's journeys so that they can come to their activities. This application works with car sharing. The application is organized into micro-services. We developed this application using the REST standard. I used Reactjs & Nestjs. I'm proud to have been able to work on this application, which presented a number of challenges.
+An experience at a security company where I worked on a security software where I created new features, did testing, improved SQL queries with Laravel's Eloquent ORM. I worked with React for the frontend and Laravel for the backend of the client application, and I also worked on the company's internal application with React for the frontend and Express for the backend. I also did the documentation with Swagger.
  
 ## 📚 Curently Learning
- I'm perfecting my NodeJS and Symfony best practices to build robust and secure api. I'm currently training on Docker to facilitate my developpment and deployment work.
+ I'm perfecting on code best practices to build robust and secure api. I'm currently training on Docker to facilitate my developpment and deployment work with container.
  
 ## 🖥️ Know Technologies
 ### Languages
